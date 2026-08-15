@@ -1,0 +1,36 @@
+{
+  "name": "petstore-pet-api-tests",
+  "version": "1.0.0",
+  "description": "Playwright API automation suite for the Swagger Petstore /pet module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:create": "playwright test tests/pet/create-pet.spec.ts",
+    "test:get": "playwright test tests/pet/get-pet.spec.ts",
+    "test:update": "playwright test tests/pet/update-pet.spec.ts",
+    "test:update-form": "playwright test tests/pet/update-pet-form-data.spec.ts",
+    "test:delete": "playwright test tests/pet/delete-pet.spec.ts",
+    "test:status": "playwright test tests/pet/find-by-status.spec.ts",
+    "test:upload": "playwright test tests/pet/upload-image.spec.ts",
+    "test:pet": "playwright test tests/pet",
+    "test:store": "playwright test tests/store",
+    "test:place-order": "playwright test tests/store/place-order.spec.ts",
+    "test:get-order": "playwright test tests/store/get-order.spec.ts",
+    "test:delete-order": "playwright test tests/store/delete-order.spec.ts",
+    "test:inventory": "playwright test tests/store/get-inventory.spec.ts",
+    "test:user": "playwright test tests/user",
+    "test:create-user": "playwright test tests/user/create-user.spec.ts",
+    "test:create-users-batch": "playwright test tests/user/create-users-batch.spec.ts",
+    "test:get-user": "playwright test tests/user/get-user.spec.ts",
+    "test:update-user": "playwright test tests/user/update-user.spec.ts",
+    "test:delete-user": "playwright test tests/user/delete-user.spec.ts",
+    "test:login-logout": "playwright test tests/user/login-logout.spec.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}
