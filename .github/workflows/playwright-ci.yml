@@ -31,7 +31,7 @@ jobs:
 
       # Step 5 — Run API tests
       - name: Run API Tests
-        run: npx playwright test --project=api
+        run: npx playwright test
 
       # Step 6 — Run UI tests
       - name: Run UI Tests
